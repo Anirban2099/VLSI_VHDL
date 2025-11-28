@@ -1,0 +1,2 @@
+vhdl isim_temp "Decoder_3_8.vhd"
+vhdl isim_temp "Decoder_3_8_output.vhd"

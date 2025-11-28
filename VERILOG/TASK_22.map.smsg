@@ -1,0 +1,1 @@
+Warning (10236): Verilog HDL Implicit Net warning at fs_using_hs.v(12): created implicit net for "bout"

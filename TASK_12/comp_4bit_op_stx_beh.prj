@@ -1,0 +1,2 @@
+vhdl isim_temp "comp_4bit.vhd"
+vhdl isim_temp "comp_4bit_op.vhd"

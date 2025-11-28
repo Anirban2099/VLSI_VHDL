@@ -1,0 +1,2 @@
+vhdl isim_temp "mux_8_1.vhd"
+vhdl isim_temp "MUX_8_1_OUTPUT.vhd"

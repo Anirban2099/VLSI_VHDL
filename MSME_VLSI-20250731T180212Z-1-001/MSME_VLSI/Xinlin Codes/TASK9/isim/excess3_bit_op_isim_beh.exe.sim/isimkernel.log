@@ -1,0 +1,10 @@
+Command line:
+   excess3_bit_op_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49797
+
+Thu Jul 10 17:07:39 2025
+
+
+ Elaboration Time: 0.03125 sec

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_13/B_to_G_output_isim_beh.exe" -prj "E:/Anirban/TASK_13/B_to_G_output_beh.prj" "work.B_to_G_output" 

@@ -1,0 +1,2 @@
+vhdl isim_temp "Binary_to_Gray.vhd"
+vhdl isim_temp "B_to_G_output.vhd"

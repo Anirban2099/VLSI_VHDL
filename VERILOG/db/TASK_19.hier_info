@@ -1,0 +1,8 @@
+|mux_or_condition
+A => F~0.DATAB
+B => F~0.DATAA
+S0 => always0~0.IN1
+S1 => always0~0.IN0
+F <= F~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

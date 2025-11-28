@@ -1,0 +1,2 @@
+vhdl work "SevenSegment.vhd"
+vhdl work "SevenSegment_output.vhd"

@@ -1,0 +1,2 @@
+vhdl work "comp_4bit.vhd"
+vhdl work "comp_4bit_op.vhd"

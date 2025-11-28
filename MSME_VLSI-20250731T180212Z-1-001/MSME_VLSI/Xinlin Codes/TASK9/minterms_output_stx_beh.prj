@@ -1,0 +1,2 @@
+vhdl isim_temp "minterms.vhd"
+vhdl isim_temp "minterms_output.vhd"

@@ -1,0 +1,2 @@
+vhdl work "Binary_to_Gray.vhd"
+vhdl work "B_to_G_output.vhd"

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_14/comparator_2_bit_op_isim_beh.exe" -prj "E:/Anirban/TASK_14/comparator_2_bit_op_beh.prj" "comparator_2_bit_op" 

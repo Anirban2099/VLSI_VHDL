@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_12/comp_4bit_op_isim_beh.exe" -prj "E:/Anirban/TASK_12/comp_4bit_op_beh.prj" "work.comp_4bit_op" 

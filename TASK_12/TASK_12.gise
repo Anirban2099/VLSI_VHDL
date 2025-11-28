@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="TASK_12.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="Dmux_1_4.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="Dmux_1_4.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="Dmux_1_4.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="FullSubtractor.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="FullSubtractor.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="FullSubtractor.xst"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="FullSubtractor_OP_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="FullSubtractor_OP_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comp_4bit.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="comp_4bit.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="comp_4bit.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comp_4bit_op_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="comp_4bit_op_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="comp_4bit_op_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comp_4bit_op_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comparator_4_bit.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="comparator_4_bit.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="comparator_4_bit.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comparator_4bit.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="comparator_4bit.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="comparator_4bit.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comparator_4bit_output_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="comparator_4bit_output_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="comparator_4bit_output_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="comparator_4bit_output_stx_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="dmux_4_1_output_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="dmux_4_1_output_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1752490744" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1752490744">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571741" xil_pn:in_ck="6568172096839409768" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1752571741">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="Dmux_1_4.vhd"/>
+      <outfile xil_pn:name="FullSubtractor.vhd"/>
+      <outfile xil_pn:name="FullSubtractor_OP.vhd"/>
+      <outfile xil_pn:name="comp_4bit.vhd"/>
+      <outfile xil_pn:name="comp_4bit_op.vhd"/>
+      <outfile xil_pn:name="dmux_4_1_output.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571749" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="4717473080118398463" xil_pn:start_ts="1752571749">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571749" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="-6782780220839407971" xil_pn:start_ts="1752571749">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571603" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="-5461759123678028812" xil_pn:start_ts="1752571603">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571749" xil_pn:in_ck="6568172096839409768" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1752571749">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="Dmux_1_4.vhd"/>
+      <outfile xil_pn:name="FullSubtractor.vhd"/>
+      <outfile xil_pn:name="FullSubtractor_OP.vhd"/>
+      <outfile xil_pn:name="comp_4bit.vhd"/>
+      <outfile xil_pn:name="comp_4bit_op.vhd"/>
+      <outfile xil_pn:name="dmux_4_1_output.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1752571751" xil_pn:in_ck="6568172096839409768" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="4442502343612468004" xil_pn:start_ts="1752571749">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="comp_4bit_op_beh.prj"/>
+      <outfile xil_pn:name="comp_4bit_op_isim_beh.exe"/>
+      <outfile xil_pn:name="fuse.log"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="xilinxsim.ini"/>
+    </transform>
+    <transform xil_pn:end_ts="1752572847" xil_pn:in_ck="-9099609549412936265" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="8858860748955432967" xil_pn:start_ts="1752572847">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="comp_4bit_op_isim_beh.wdb"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="isim.log"/>
+    </transform>
+  </transforms>
+
+</generated_project>

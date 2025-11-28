@@ -1,0 +1,29 @@
+Command line:
+   up_counte_op_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50130
+
+Thu Jul 17 15:29:54 2025
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5150.79 Meg
+
+ Total Signals          : 6
+ Total Nets             : 6
+ Total Signal Drivers   : 3
+ Total Blocks           : 5
+ Total Primitive Blocks : 4
+ Total Processes        : 3
+ Total Traceable Variables  : 11
+ Total Scalar Nets and Variables : 385
+Total Line Count : 12
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 5150.79 Meg
+
+Thu Jul 17 15:29:56 2025
+

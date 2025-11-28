@@ -1,0 +1,14 @@
+module fs_using_hs (
+input a,
+input b,
+input c,
+output diff,
+output cy );
+
+wire d1,b1,b2;
+
+half_sub u1(a,b,d1,b1);
+half_sub u2(c,d1,diff,b2);
+
+assign cry = b1|b2;
+endmodule

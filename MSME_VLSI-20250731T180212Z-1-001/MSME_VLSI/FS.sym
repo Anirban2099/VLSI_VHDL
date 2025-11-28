@@ -1,0 +1,143 @@
+DSCH 2.7f
+VERSION 6/30/2025 4:16:48 PM
+BB(11,-5,74,40)
+SYM  #FS
+BB(30,0,50,40)
+TITLE 40 -2  #FS
+MODEL 6000
+PROP                                                                                                                                   
+REC(35,5,10,30,r)
+VIS 5
+PIN(30,10,0.000,0.000)A
+PIN(30,20,0.000,0.000)B
+PIN(30,30,0.000,0.000)C
+PIN(50,20,2.000,0.140)borrow
+PIN(50,10,2.000,0.140)difference
+LIG(30,10,35,10)
+LIG(30,20,35,20)
+LIG(30,30,35,30)
+LIG(45,20,50,20)
+LIG(45,10,50,10)
+LIG(35,5,35,35)
+LIG(35,5,45,5)
+LIG(45,5,45,35)
+LIG(45,35,35,35)
+VLG  module FS( A,B,C,borrow,difference);
+VLG   input A,B,C;
+VLG   output borrow,difference;
+VLG   wire w9,w10;
+VLG   or #(16) or(borrow,w4,w7);
+VLG   xor #(15) sub_1(difference,w1,C);
+VLG   not #(12) sub_2(w9,w1);
+VLG   and #(15) sub_3(w4,C,w9);
+VLG   xor #(22) sub_4(w1,A,B);
+VLG   not #(12) sub_5(w10,A);
+VLG   and #(15) sub_6(w7,B,w10);
+VLG  endmodule
+FSYM
+SYM  #button1
+BB(11,6,20,14)
+TITLE 15 10  #button
+MODEL 59
+PROP                                                                                                                                   
+REC(12,7,6,6,r)
+VIS 1
+PIN(20,10,0.000,0.000)in1
+LIG(19,10,20,10)
+LIG(11,14,11,6)
+LIG(19,14,11,14)
+LIG(19,6,19,14)
+LIG(11,6,19,6)
+LIG(12,13,12,7)
+LIG(18,13,12,13)
+LIG(18,7,18,13)
+LIG(12,7,18,7)
+FSYM
+SYM  #button2
+BB(11,16,20,24)
+TITLE 15 20  #button
+MODEL 59
+PROP                                                                                                                                   
+REC(12,17,6,6,r)
+VIS 1
+PIN(20,20,0.000,0.000)in2
+LIG(19,20,20,20)
+LIG(11,24,11,16)
+LIG(19,24,11,24)
+LIG(19,16,19,24)
+LIG(11,16,19,16)
+LIG(12,23,12,17)
+LIG(18,23,12,23)
+LIG(18,17,18,23)
+LIG(12,17,18,17)
+FSYM
+SYM  #button3
+BB(11,26,20,34)
+TITLE 15 30  #button
+MODEL 59
+PROP                                                                                                                                   
+REC(12,27,6,6,r)
+VIS 1
+PIN(20,30,0.000,0.000)in3
+LIG(19,30,20,30)
+LIG(11,34,11,26)
+LIG(19,34,11,34)
+LIG(19,26,19,34)
+LIG(11,26,19,26)
+LIG(12,33,12,27)
+LIG(18,33,12,33)
+LIG(18,27,18,33)
+LIG(12,27,18,27)
+FSYM
+SYM  #light1
+BB(58,-5,64,9)
+TITLE 60 9  #light
+MODEL 49
+PROP                                                                                                                                   
+REC(59,-4,4,4,r)
+VIS 1
+PIN(60,10,0.000,0.000)out1
+LIG(63,1,63,-4)
+LIG(63,-4,62,-5)
+LIG(59,-4,59,1)
+LIG(62,6,62,3)
+LIG(61,6,64,6)
+LIG(61,8,63,6)
+LIG(62,8,64,6)
+LIG(58,3,64,3)
+LIG(60,3,60,10)
+LIG(58,1,58,3)
+LIG(64,1,58,1)
+LIG(64,3,64,1)
+LIG(60,-5,59,-4)
+LIG(62,-5,60,-5)
+FSYM
+SYM  #light2
+BB(68,5,74,19)
+TITLE 70 19  #light
+MODEL 49
+PROP                                                                                                                                   
+REC(69,6,4,4,r)
+VIS 1
+PIN(70,20,0.000,0.000)out2
+LIG(73,11,73,6)
+LIG(73,6,72,5)
+LIG(69,6,69,11)
+LIG(72,16,72,13)
+LIG(71,16,74,16)
+LIG(71,18,73,16)
+LIG(72,18,74,16)
+LIG(68,13,74,13)
+LIG(70,13,70,20)
+LIG(68,11,68,13)
+LIG(74,11,68,11)
+LIG(74,13,74,11)
+LIG(70,5,69,6)
+LIG(72,5,70,5)
+FSYM
+LIG(20,10,30,10)
+LIG(20,20,30,20)
+LIG(20,30,30,30)
+LIG(50,10,60,10)
+LIG(50,20,70,20)
+FFIG C:\Users\Administrator\OneDrive\File\VLSI FILE\VLSI Software\microwind\mw-tools\Export dsch2\FS.sym

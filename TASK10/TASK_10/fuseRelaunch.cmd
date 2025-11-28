@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK10/TASK_10/selectors_output_isim_beh.exe" -prj "E:/Anirban/TASK10/TASK_10/selectors_output_beh.prj" "work.selectors_output" 

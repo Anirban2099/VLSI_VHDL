@@ -1,0 +1,29 @@
+Command line:
+   dmux_4_1_output_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50604
+
+Mon Jul 14 16:54:23 2025
+
+
+ Elaboration Time: 0.09375 sec
+
+ Current Memory Usage: 5151.28 Meg
+
+ Total Signals          : 6
+ Total Nets             : 7
+ Total Signal Drivers   : 3
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 2
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 367
+Total Line Count : 25
+
+ Total Simulation Time: 0.09375 sec
+
+ Current Memory Usage: 5151.28 Meg
+
+Mon Jul 14 16:54:48 2025
+

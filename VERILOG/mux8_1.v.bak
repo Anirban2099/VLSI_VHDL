@@ -1,0 +1,20 @@
+module mux8_1(
+input [7:0] d,
+input [2:0] s,
+output reg y );
+
+always @(*) begin
+case(s)
+3'b000: y= D[0];
+3'b001: y= D[1];
+3'b010: y= D[2];
+3'b011: y= D[3];
+3'b100: y= D[4];
+3'b101: y= D[5];
+3'b110: y= D[6];
+3'b111: y= D[7];
+default:y= 1'b0;
+endcase
+end
+
+endmodule

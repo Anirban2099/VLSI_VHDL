@@ -1,0 +1,2 @@
+vhdl isim_temp "tristate.vhd"
+vhdl isim_temp "tristate_inverter_op.vhd"

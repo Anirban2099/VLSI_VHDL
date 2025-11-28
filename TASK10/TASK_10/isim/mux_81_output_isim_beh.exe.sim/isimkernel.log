@@ -1,0 +1,29 @@
+Command line:
+   mux_81_output_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  60956
+
+Fri Jul 11 15:27:06 2025
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5150.74 Meg
+
+ Total Signals          : 6
+ Total Nets             : 12
+ Total Signal Drivers   : 3
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 2
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 372
+Total Line Count : 82
+
+ Total Simulation Time: 0.03125 sec
+
+ Current Memory Usage: 4678.89 Meg
+
+Fri Jul 11 15:30:48 2025
+

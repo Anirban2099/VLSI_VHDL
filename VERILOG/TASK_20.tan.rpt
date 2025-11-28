@@ -1,0 +1,126 @@
+Classic Timing Analyzer report for TASK_20
+Wed Jul 23 15:19:07 2025
+Quartus II Version 7.1 Build 156 04/30/2007 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. tpd
+  5. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2007 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                     ;
++------------------------------+-------+---------------+-------------+--------+--------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From   ; To     ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+-------------+--------+--------+------------+----------+--------------+
+; Worst-case tpd               ; N/A   ; None          ; 8.964 ns    ; bcd[3] ; seg[4] ; --         ; --       ; 0            ;
+; Total number of failed paths ;       ;               ;             ;        ;        ;            ;          ; 0            ;
++------------------------------+-------+---------------+-------------+--------+--------+------------+----------+--------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                ; Setting            ; From ; To ; Entity Name ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                           ; EP2S15F484C3       ;      ;    ;             ;
+; Timing Models                                         ; Final              ;      ;    ;             ;
+; Default hold multicycle                               ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains             ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                        ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                      ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                 ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements               ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                      ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                  ; Off                ;      ;    ;             ;
+; Number of source nodes to report per destination node ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                 ; 10                 ;      ;    ;             ;
+; Number of paths to report                             ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                          ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                            ; Off                ;      ;    ;             ;
++-------------------------------------------------------+--------------------+------+----+-------------+
+
+
++---------------------------------------------------------------+
+; tpd                                                           ;
++-------+-------------------+-----------------+--------+--------+
+; Slack ; Required P2P Time ; Actual P2P Time ; From   ; To     ;
++-------+-------------------+-----------------+--------+--------+
+; N/A   ; None              ; 8.964 ns        ; bcd[3] ; seg[4] ;
+; N/A   ; None              ; 8.940 ns        ; bcd[2] ; seg[4] ;
+; N/A   ; None              ; 8.833 ns        ; bcd[3] ; seg[3] ;
+; N/A   ; None              ; 8.807 ns        ; bcd[2] ; seg[3] ;
+; N/A   ; None              ; 8.791 ns        ; bcd[1] ; seg[4] ;
+; N/A   ; None              ; 8.670 ns        ; bcd[1] ; seg[3] ;
+; N/A   ; None              ; 8.648 ns        ; bcd[0] ; seg[4] ;
+; N/A   ; None              ; 8.507 ns        ; bcd[0] ; seg[3] ;
+; N/A   ; None              ; 8.382 ns        ; bcd[2] ; seg[6] ;
+; N/A   ; None              ; 8.278 ns        ; bcd[3] ; seg[6] ;
+; N/A   ; None              ; 8.155 ns        ; bcd[1] ; seg[6] ;
+; N/A   ; None              ; 8.077 ns        ; bcd[0] ; seg[6] ;
+; N/A   ; None              ; 7.666 ns        ; bcd[3] ; seg[0] ;
+; N/A   ; None              ; 7.640 ns        ; bcd[2] ; seg[0] ;
+; N/A   ; None              ; 7.538 ns        ; bcd[1] ; seg[0] ;
+; N/A   ; None              ; 7.517 ns        ; bcd[3] ; seg[1] ;
+; N/A   ; None              ; 7.491 ns        ; bcd[2] ; seg[1] ;
+; N/A   ; None              ; 7.441 ns        ; bcd[2] ; seg[2] ;
+; N/A   ; None              ; 7.427 ns        ; bcd[3] ; seg[5] ;
+; N/A   ; None              ; 7.403 ns        ; bcd[2] ; seg[5] ;
+; N/A   ; None              ; 7.354 ns        ; bcd[1] ; seg[1] ;
+; N/A   ; None              ; 7.345 ns        ; bcd[0] ; seg[0] ;
+; N/A   ; None              ; 7.308 ns        ; bcd[3] ; seg[2] ;
+; N/A   ; None              ; 7.300 ns        ; bcd[1] ; seg[2] ;
+; N/A   ; None              ; 7.250 ns        ; bcd[1] ; seg[5] ;
+; N/A   ; None              ; 7.195 ns        ; bcd[0] ; seg[1] ;
+; N/A   ; None              ; 7.141 ns        ; bcd[0] ; seg[2] ;
+; N/A   ; None              ; 7.111 ns        ; bcd[0] ; seg[5] ;
++-------+-------------------+-----------------+--------+--------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 7.1 Build 156 04/30/2007 SJ Web Edition
+    Info: Processing started: Wed Jul 23 15:19:07 2025
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off TASK_20 -c TASK_20 --timing_analysis_only
+Info: Longest tpd from source pin "bcd[3]" to destination pin "seg[4]" is 8.964 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.809 ns) = 0.809 ns; Loc. = PIN_AB13; Fanout = 7; PIN Node = 'bcd[3]'
+    Info: 2: + IC(3.816 ns) + CELL(0.366 ns) = 4.991 ns; Loc. = LCCOMB_X17_Y1_N10; Fanout = 1; COMB Node = 'WideOr2~4'
+    Info: 3: + IC(1.819 ns) + CELL(2.154 ns) = 8.964 ns; Loc. = PIN_T21; Fanout = 0; PIN Node = 'seg[4]'
+    Info: Total cell delay = 3.329 ns ( 37.14 % )
+    Info: Total interconnect delay = 5.635 ns ( 62.86 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Allocated 176 megabytes of memory during processing
+    Info: Processing ended: Wed Jul 23 15:19:07 2025
+    Info: Elapsed time: 00:00:00
+
+

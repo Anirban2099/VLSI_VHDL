@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_15/Logical_output_isim_beh.exe" -prj "E:/Anirban/TASK_15/Logical_output_beh.prj" "work.Logical_output" 

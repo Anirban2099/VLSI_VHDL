@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_16/updown_counter_output_isim_beh.exe" -prj "E:/Anirban/TASK_16/updown_counter_output_beh.prj" "work.updown_counter_output" 

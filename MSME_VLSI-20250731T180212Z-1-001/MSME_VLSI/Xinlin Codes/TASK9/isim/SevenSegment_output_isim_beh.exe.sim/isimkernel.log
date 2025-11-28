@@ -1,0 +1,29 @@
+Command line:
+   SevenSegment_output_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49784
+
+Wed Jul 09 18:03:52 2025
+
+
+ Elaboration Time: 0.015625 sec
+
+ Current Memory Usage: 5151.32 Meg
+
+ Total Signals          : 22
+ Total Nets             : 11
+ Total Signal Drivers   : 11
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 8
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 371
+Total Line Count : 58
+
+ Total Simulation Time: 0.109375 sec
+
+ Current Memory Usage: 4679.46 Meg
+
+Wed Jul 09 18:31:34 2025
+

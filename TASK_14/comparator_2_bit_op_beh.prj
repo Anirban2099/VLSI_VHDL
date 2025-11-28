@@ -1,0 +1,2 @@
+vhdl work "comparator_2_bit.vhd"
+vhdl work "comparator_2_bit_op.vhd"

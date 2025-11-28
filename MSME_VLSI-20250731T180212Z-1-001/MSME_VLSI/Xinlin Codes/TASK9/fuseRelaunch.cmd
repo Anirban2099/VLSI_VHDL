@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK9/minterms_output_isim_beh.exe" -prj "E:/Anirban/TASK9/minterms_output_beh.prj" "work.minterms_output" 

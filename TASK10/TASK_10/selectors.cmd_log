@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "E:/Anirban/TASK10/TASK_10/selectors.xst" -ofn "E:/Anirban/TASK10/TASK_10/selectors.syr" 

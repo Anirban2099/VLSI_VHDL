@@ -1,0 +1,2 @@
+vhdl isim_temp "excess3bit_BCD.vhd"
+vhdl isim_temp "excess3bit_bcd_op.vhd"

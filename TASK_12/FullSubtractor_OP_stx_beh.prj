@@ -1,0 +1,2 @@
+vhdl isim_temp "FullSubtractor.vhd"
+vhdl isim_temp "FullSubtractor_OP.vhd"

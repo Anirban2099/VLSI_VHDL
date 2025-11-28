@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_17/xnor_output_isim_beh.exe" -prj "E:/Anirban/TASK_17/xnor_output_beh.prj" "work.xnor_output" 

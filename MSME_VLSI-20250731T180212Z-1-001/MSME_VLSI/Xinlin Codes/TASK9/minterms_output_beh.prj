@@ -1,0 +1,2 @@
+vhdl work "minterms.vhd"
+vhdl work "minterms_output.vhd"

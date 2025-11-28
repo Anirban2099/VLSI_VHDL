@@ -1,0 +1,83 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+C:\Xilinx\14.7\ISE_DS\ISE\bin\nt64\unwrapped\trce.exe -intstyle ise -v 3 -s 3
+-n 3 -fastpaths -xml demux_8_1.twx demux_8_1.ncd -o demux_8_1.twr demux_8_1.pcf
+
+Design file:              demux_8_1.ncd
+Physical constraint file: demux_8_1.pcf
+Device,package,speed:     xc7a100t,csg324,C,-3 (PRODUCTION 1.10 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+D              |Y0             |    5.448|
+D              |Y1             |    5.258|
+D              |Y2             |    5.288|
+D              |Y3             |    5.214|
+D              |Y4             |    5.311|
+D              |Y5             |    5.230|
+D              |Y6             |    5.307|
+D              |Y7             |    5.291|
+S0             |Y0             |    5.583|
+S0             |Y1             |    5.409|
+S0             |Y2             |    5.385|
+S0             |Y3             |    5.303|
+S0             |Y4             |    5.483|
+S0             |Y5             |    5.404|
+S0             |Y6             |    5.473|
+S0             |Y7             |    5.461|
+S1             |Y0             |    5.328|
+S1             |Y1             |    5.146|
+S1             |Y2             |    5.604|
+S1             |Y3             |    5.538|
+S1             |Y4             |    5.509|
+S1             |Y5             |    5.422|
+S1             |Y6             |    5.506|
+S1             |Y7             |    5.483|
+S2             |Y0             |    5.686|
+S2             |Y1             |    5.508|
+S2             |Y2             |    5.661|
+S2             |Y3             |    5.591|
+S2             |Y4             |    5.397|
+S2             |Y5             |    5.309|
+S2             |Y6             |    5.388|
+S2             |Y7             |    5.364|
+---------------+---------------+---------+
+
+
+Analysis completed Wed Jul 09 17:56:38 2025 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 5003 MB
+
+
+

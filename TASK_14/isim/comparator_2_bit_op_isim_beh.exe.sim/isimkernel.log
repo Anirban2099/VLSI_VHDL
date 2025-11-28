@@ -1,0 +1,29 @@
+Command line:
+   comparator_2_bit_op_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  50496
+
+Tue Jul 15 17:01:00 2025
+
+
+ Elaboration Time: 0.03125 sec
+
+ Current Memory Usage: 5151.32 Meg
+
+ Total Signals          : 10
+ Total Nets             : 7
+ Total Signal Drivers   : 5
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 2
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 367
+Total Line Count : 32
+
+ Total Simulation Time: 0.046875 sec
+
+ Current Memory Usage: 4679.46 Meg
+
+Tue Jul 15 17:08:40 2025
+

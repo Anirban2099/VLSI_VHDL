@@ -1,0 +1,2 @@
+vhdl isim_temp "comparator_2_bit.vhd"
+vhdl isim_temp "comparator_2_bit_op.vhd"

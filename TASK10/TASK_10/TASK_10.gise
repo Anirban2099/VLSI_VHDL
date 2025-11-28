@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<generated_project xmlns="http://www.xilinx.com/XMLSchema" xmlns:xil_pn="http://www.xilinx.com/XMLSchema">
+
+  <!--                                                          -->
+
+  <!--             For tool use only. Do not edit.              -->
+
+  <!--                                                          -->
+
+  <!-- ProjectNavigator created generated project file.         -->
+
+  <!-- For use in tracking generated file and other information -->
+
+  <!-- allowing preservation of process status.                 -->
+
+  <!--                                                          -->
+
+  <!-- Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved. -->
+
+  <version xmlns="http://www.xilinx.com/XMLSchema">11.1</version>
+
+  <sourceproject xmlns="http://www.xilinx.com/XMLSchema" xil_pn:fileType="FILE_XISE" xil_pn:name="TASK_10.xise"/>
+
+  <files xmlns="http://www.xilinx.com/XMLSchema">
+    <file xil_pn:fileType="FILE_XMSGS" xil_pn:name="_xmsgs/xst.xmsgs"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="dmux1_2.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="dmux1_2.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="dmux1_2.xst"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="dmux_1_2_op_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="dmux_1_2_op_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="excess3bit_BCD.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="excess3bit_BCD.stx"/>
+    <file xil_pn:fileType="FILE_XST" xil_pn:name="excess3bit_BCD.xst"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="excess3bit_bcd_op_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="excess3bit_bcd_op_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_LOG" xil_pn:name="fuse.log"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="isim"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_CMD" xil_pn:name="isim.cmd"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_LOG" xil_pn:name="isim.log"/>
+    <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="mux_81.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="mux_81.lso"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGC" xil_pn:name="mux_81.ngc"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_NGR" xil_pn:name="mux_81.ngr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux_81.prj"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_STX" xil_pn:name="mux_81.stx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="mux_81.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="mux_81.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux_81_output_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="mux_81_output_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="mux_81_output_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="mux_81_output_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_HTML" xil_pn:name="mux_81_summary.html"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="mux_81_xst.xrpt"/>
+    <file xil_pn:fileType="FILE_CMD_LOG" xil_pn:name="selectors.cmd_log"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_LSO" xil_pn:name="selectors.lso"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="selectors.prj"/>
+    <file xil_pn:fileType="FILE_XST_STX" xil_pn:name="selectors.stx"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST_REPORT" xil_pn:name="selectors.syr"/>
+    <file xil_pn:branch="Implementation" xil_pn:fileType="FILE_XST" xil_pn:name="selectors.xst"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="selectors_output_beh.prj"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_ISIM_EXE" xil_pn:name="selectors_output_isim_beh.exe"/>
+    <file xil_pn:fileType="FILE_ISIM_MISC" xil_pn:name="selectors_output_isim_beh.wdb"/>
+    <file xil_pn:fileType="FILE_XST_PROJECT" xil_pn:name="selectors_output_stx_beh.prj"/>
+    <file xil_pn:fileType="FILE_XRPT" xil_pn:name="selectors_xst.xrpt"/>
+    <file xil_pn:fileType="FILE_FITTER_REPORT" xil_pn:name="webtalk_pn.xml"/>
+    <file xil_pn:branch="BehavioralSim" xil_pn:fileType="FILE_INI" xil_pn:name="xilinxsim.ini"/>
+    <file xil_pn:fileType="FILE_DIRECTORY" xil_pn:name="xst"/>
+  </files>
+
+  <transforms xmlns="http://www.xilinx.com/XMLSchema">
+    <transform xil_pn:end_ts="1752233510" xil_pn:name="TRAN_copyInitialToAbstractSimulation" xil_pn:start_ts="1752233510">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233641" xil_pn:in_ck="-9078041149290773327" xil_pn:name="TRAN_copyAbstractToPostAbstractSimulation" xil_pn:start_ts="1752233641">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="dmux1_2.vhd"/>
+      <outfile xil_pn:name="dmux_1_2_op.vhd"/>
+      <outfile xil_pn:name="excess3bit_BCD.vhd"/>
+      <outfile xil_pn:name="excess3bit_bcd_op.vhd"/>
+      <outfile xil_pn:name="mux_81.vhd"/>
+      <outfile xil_pn:name="mux_81_output.vhd"/>
+      <outfile xil_pn:name="selectors.vhd"/>
+      <outfile xil_pn:name="selectors_output.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233646" xil_pn:name="TRAN_xawsToSimhdl" xil_pn:prop_ck="-7889261621053532796" xil_pn:start_ts="1752233646">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233646" xil_pn:name="TRAN_schematicsToHdlSim" xil_pn:prop_ck="5132373987338438050" xil_pn:start_ts="1752233646">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752232935" xil_pn:name="TRAN_regenerateCoresSim" xil_pn:prop_ck="-7783134767582454020" xil_pn:start_ts="1752232935">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233646" xil_pn:in_ck="-9078041149290773327" xil_pn:name="TRAN_copyPostAbstractToPreSimulation" xil_pn:start_ts="1752233646">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <outfile xil_pn:name="dmux1_2.vhd"/>
+      <outfile xil_pn:name="dmux_1_2_op.vhd"/>
+      <outfile xil_pn:name="excess3bit_BCD.vhd"/>
+      <outfile xil_pn:name="excess3bit_bcd_op.vhd"/>
+      <outfile xil_pn:name="mux_81.vhd"/>
+      <outfile xil_pn:name="mux_81_output.vhd"/>
+      <outfile xil_pn:name="selectors.vhd"/>
+      <outfile xil_pn:name="selectors_output.vhd"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233649" xil_pn:in_ck="-9078041149290773327" xil_pn:name="TRAN_ISimulateBehavioralModelRunFuse" xil_pn:prop_ck="-38727862388539794" xil_pn:start_ts="1752233646">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="fuse.log"/>
+      <outfile xil_pn:name="isim"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="selectors_output_beh.prj"/>
+      <outfile xil_pn:name="selectors_output_isim_beh.exe"/>
+      <outfile xil_pn:name="xilinxsim.ini"/>
+    </transform>
+    <transform xil_pn:end_ts="1752233767" xil_pn:in_ck="-3555988813628233871" xil_pn:name="TRAN_ISimulateBehavioralModel" xil_pn:prop_ck="-3482150466186192399" xil_pn:start_ts="1752233767">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+      <status xil_pn:value="OutOfDateForProperties"/>
+      <status xil_pn:value="OutOfDateForPredecessor"/>
+      <status xil_pn:value="OutOfDateForOutputs"/>
+      <status xil_pn:value="OutputChanged"/>
+      <outfile xil_pn:name="isim.cmd"/>
+      <outfile xil_pn:name="isim.log"/>
+      <outfile xil_pn:name="selectors_output_isim_beh.wdb"/>
+    </transform>
+    <transform xil_pn:end_ts="1752227019" xil_pn:name="TRAN_copyInitialToXSTAbstractSynthesis" xil_pn:start_ts="1752227019">
+      <status xil_pn:value="SuccessfullyRun"/>
+      <status xil_pn:value="ReadyToRun"/>
+    </transform>
+  </transforms>
+
+</generated_project>

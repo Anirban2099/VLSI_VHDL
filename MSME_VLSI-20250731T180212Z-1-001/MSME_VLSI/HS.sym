@@ -1,0 +1,27 @@
+USER SYMBOL by DSCH 2.7f
+DATE 6/30/2025 3:40:40 PM
+SYM  #HS
+BB(0,0,20,30)
+TITLE 10 -2  #HS
+MODEL 6000
+REC(5,5,10,20)
+PIN(0,10,0.00,0.00)A
+PIN(0,20,0.00,0.00)B
+PIN(20,10,2.00,1.00)difference
+PIN(20,20,2.00,1.00)borrow
+LIG(0,10,5,10)
+LIG(0,20,5,20)
+LIG(15,10,20,10)
+LIG(15,20,20,20)
+LIG(5,5,5,25)
+LIG(5,5,15,5)
+LIG(15,5,15,25)
+LIG(15,25,5,25)
+VLG module HS( A,B,difference,borrow);
+VLG  input A,B;
+VLG  output difference,borrow;
+VLG  xor #(16) xor(difference,A,B);
+VLG  not #(10) inv(w4,A);
+VLG  and #(16) and(borrow,B,w4);
+VLG endmodule
+FSYM

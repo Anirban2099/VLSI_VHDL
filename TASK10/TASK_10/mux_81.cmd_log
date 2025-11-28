@@ -1,0 +1,1 @@
+xst -intstyle ise -ifn "E:/Anirban/TASK10/TASK_10/mux_81.xst" -ofn "E:/Anirban/TASK10/TASK_10/mux_81.syr" 

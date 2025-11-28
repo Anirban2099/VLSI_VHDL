@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "E:/Anirban/TASK_11/dmux_1_8_concatenation_op_isim_beh.exe" -prj "E:/Anirban/TASK_11/dmux_1_8_concatenation_op_beh.prj" "dmux_1_8_concatenation_op" 

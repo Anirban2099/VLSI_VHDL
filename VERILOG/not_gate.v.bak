@@ -1,0 +1,10 @@
+module not_gate(
+input x,
+output reg y);
+
+always @(x) begin
+
+ y= ~x;
+
+end
+endmodule

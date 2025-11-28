@@ -1,0 +1,2 @@
+vhdl isim_temp "lamp_switch.vhd"
+vhdl isim_temp "Lamp_output.vhd"

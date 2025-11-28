@@ -1,0 +1,22 @@
+|dmux1_8
+d => y~7.DATAB
+d => y~6.DATAB
+d => y~5.DATAB
+d => y~4.DATAB
+d => y~3.DATAB
+d => y~2.DATAB
+d => y~1.DATAB
+d => y~0.DATAB
+s[0] => Decoder0.IN2
+s[1] => Decoder0.IN1
+s[2] => Decoder0.IN0
+y[0] <= y~7.DB_MAX_OUTPUT_PORT_TYPE
+y[1] <= y~6.DB_MAX_OUTPUT_PORT_TYPE
+y[2] <= y~5.DB_MAX_OUTPUT_PORT_TYPE
+y[3] <= y~4.DB_MAX_OUTPUT_PORT_TYPE
+y[4] <= y~3.DB_MAX_OUTPUT_PORT_TYPE
+y[5] <= y~2.DB_MAX_OUTPUT_PORT_TYPE
+y[6] <= y~1.DB_MAX_OUTPUT_PORT_TYPE
+y[7] <= y~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

@@ -1,0 +1,29 @@
+Command line:
+   excess3bit_output_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  49795
+
+Thu Jul 10 17:02:11 2025
+
+
+ Elaboration Time: 0.0625 sec
+
+ Current Memory Usage: 5150.7 Meg
+
+ Total Signals          : 16
+ Total Nets             : 8
+ Total Signal Drivers   : 8
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 4
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 368
+Total Line Count : 54
+
+ Total Simulation Time: 0.09375 sec
+
+ Current Memory Usage: 5465.27 Meg
+
+Thu Jul 10 17:02:44 2025
+

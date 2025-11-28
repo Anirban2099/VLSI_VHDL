@@ -1,0 +1,29 @@
+Command line:
+   selectors_output_isim_beh.exe
+     -simmode  gui
+     -simrunnum  2
+     -socket  60969
+
+Fri Jul 11 17:06:08 2025
+
+
+ Elaboration Time: 0.015625 sec
+ Current Memory Usage: 5151.32 Meg
+
+ Total Signals          : 8
+ Total Nets             : 6
+ Total Signal Drivers   : 4
+ Total Blocks           : 3
+ Total Primitive Blocks : 2
+ Total Processes        : 2
+ Total Traceable Variables  : 8
+ Total Scalar Nets and Variables : 366
+Total Line Count : 34
+
+ Total Simulation Time: 0.03125 sec
+
+ Current Memory Usage: 4679.46 Meg
+
+Fri Jul 11 17:08:56 2025
+
+

@@ -1,0 +1,2 @@
+vhdl isim_temp "up_counter_4bit.vhd"
+vhdl isim_temp "up_counte_op.vhd"

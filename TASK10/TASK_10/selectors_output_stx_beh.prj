@@ -1,0 +1,2 @@
+vhdl isim_temp "selectors.vhd"
+vhdl isim_temp "selectors_output.vhd"
